@@ -1,0 +1,34 @@
+# Arquivos do Android Studio / IntelliJ / Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Binários e arquivos gerados
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+output-metadata.json
+
+# Assinaturas, chaves e segredos locais
+*.jks
+*.keystore
+*.env
+google-services.json
+
+# Credenciais do MySQL (IP, porta, usuário e senha)
+app/src/main/java/com/ifpa/manutencaoveiculos/database/ConexaoMySQL.java
+
+# Logs e arquivos temporários do sistema
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
+desktop.ini

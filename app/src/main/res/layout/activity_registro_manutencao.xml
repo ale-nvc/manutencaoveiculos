@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Registrar Manutenção"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spnTipoManutencao"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/edtDataRealizacao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Data (YYYY-MM-DD, ex: 2026-12-15) *"
+            android:inputType="date" />
+
+        <EditText
+            android:id="@+id/edtKmRegistro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Quilometragem no Registro *"
+            android:inputType="number" />
+
+        <Spinner
+            android:id="@+id/spnOficinaManutencao"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp" />
+
+        <Spinner
+            android:id="@+id/spnStatusManutencao"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/edtDescricaoGeral"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Observações / Descrição Geral" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="12dp"
+            android:background="#CCCCCC" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Adicionar Serviços / Peças Executados"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spnServicoPecaItem"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/edtQtdItem"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Qtd (ex: 1)"
+                android:inputType="number"
+                android:text="1" />
+
+            <EditText
+                android:id="@+id/edtValorUnitarioItem"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="6dp"
+                android:layout_weight="1.5"
+                android:hint="Valor Unit. (R$)"
+                android:inputType="numberDecimal" />
+
+            <EditText
+                android:id="@+id/edtGarantiaMesesItem"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.2"
+                android:hint="Garantia (m)"
+                android:inputType="number"
+                android:text="0" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnAdicionarItemLista"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="+ Incluir Item na Manutenção" />
+
+        <TextView
+            android:id="@+id/txtItensAdicionados"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Nenhum item adicionado ainda." />
+
+        <TextView
+            android:id="@+id/txtValorTotalManutencao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Valor Total: R$ 0.00"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnFinalizarManutencao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Salvar Manutenção no Banco" />
+    </LinearLayout>
+</ScrollView>
